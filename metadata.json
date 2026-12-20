@@ -1,0 +1,6 @@
+{
+  "name": "ABC Alphabet Learning Games",
+  "description": "Interactive ABC alphabet learning games for children aged 3 to 8 with 3D cartoon graphics, voice pronunciation, tracing, matching, memory, quizzes, and balloon pop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
