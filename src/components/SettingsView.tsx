@@ -4,6 +4,7 @@ import { BADGES_META } from '../data/alphabet';
 import { audio } from '../utils/audio';
 import { AppSettings, ProgressState } from '../utils/storage';
 import { GameHeader } from './SharedUI';
+import { PWAInstallButton } from './PWAControls';
 
 interface SettingsViewProps {
   progress: ProgressState;
@@ -124,6 +125,9 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           </div>
         )}
       </div>
+
+      {/* App Install Card */}
+      <PWAInstallButton variant="card" />
 
       {/* Achievement Badges */}
       <div className="bg-white rounded-[2rem] p-6 border-2 border-amber-200 toy-shadow">

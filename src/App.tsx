@@ -17,6 +17,7 @@ import {
 } from './utils/storage';
 import { HomeScreen } from './components/HomeScreen';
 import { SettingsView } from './components/SettingsView';
+import { OfflineIndicator, PWAInstallButton } from './components/PWAControls';
 import { LearnAbcGame } from './components/games/LearnAbcGame';
 import { TracingGame } from './components/games/TracingGame';
 import { MatchPicturesGame } from './components/games/MatchPicturesGame';
@@ -225,8 +226,9 @@ export default function App() {
             })}
           </nav>
 
-          {/* Right Controls: Stars, Coins, Audio, Mobile Menu */}
+          {/* Right Controls: Stars, Coins, Install, Audio, Mobile Menu */}
           <div className="flex items-center gap-2 shrink-0">
+            <PWAInstallButton variant="compact" />
             <div className="hidden sm:inline-flex items-center gap-2.5 text-sm font-display font-bold tabular-nums mr-1">
               <span className="inline-flex items-center gap-1 text-amber-600">
                 <Star className="w-4 h-4 fill-amber-400 text-amber-500" />
@@ -440,6 +442,8 @@ export default function App() {
           </div>
         </div>
       </footer>
+      {/* Offline status indicator shown only when device loses connectivity */}
+      <OfflineIndicator />
     </div>
   );
 }
